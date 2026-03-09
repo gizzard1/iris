@@ -38,5 +38,5 @@ El programa generará las siguientes salidas:
 
 El análisis de los datos de la flor iris permite comprender mejor las características de cada especie y cómo se relacionan entre sí. Las gráficas de dispersión, histogramas y diagramas de caja proporcionan una visualización clara de la distribución y dispersión de los datos, mientras que las medidas estadísticas ofrecen una comprensión cuantitativa de las tendencias y variabilidad presentes en el conjunto de datos.
 
-## Autor: [Tu Nombre]
-## Fecha: [Fecha de creación del proyecto]
+## Autor: Mauricio David Delgado Solorio
+## Fecha: 09 de marzo del 2026
